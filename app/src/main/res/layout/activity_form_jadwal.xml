@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_navy">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvTitleForm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tambah Jadwal Baru"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/etMatkul"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nama Mata Kuliah"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etDosen"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Nama Dosen"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginBottom="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:baselineAligned="false">
+
+            <EditText
+                android:id="@+id/etHari"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:hint="Hari"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8"
+                android:backgroundTint="#3B82F6"/>
+
+            <EditText
+                android:id="@+id/etKelas"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:hint="Kelas"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8"
+                android:backgroundTint="#3B82F6"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:id="@+id/etJamMulai"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:hint="Jam Mulai"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8"
+                android:backgroundTint="#3B82F6"/>
+
+            <EditText
+                android:id="@+id/etJamSelesai"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:hint="Jam Selesai"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#94A3B8"
+                android:backgroundTint="#3B82F6"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etRuangan"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Ruangan"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#94A3B8"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginTop="10dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSimpanJadwal"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:text="SIMPAN DATA"
+            app:cornerRadius="8dp"
+            android:backgroundTint="#3B82F6"/>
+
+    </LinearLayout>
+</ScrollView>
